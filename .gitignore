@@ -1,0 +1,5 @@
+*.pkt.bak
+*.pka.bak
+*.log
+.DS_Store
+Thumbs.db
